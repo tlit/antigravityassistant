@@ -1,0 +1,15 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-black text-white antialiased;
+  }
+}
+
+/* Custom scrollbar or selection styles can go here */
+::selection {
+    background: rgba(6, 182, 212, 0.2);
+    color: white;
+}

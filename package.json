@@ -1,0 +1,58 @@
+{
+  "name": "antigravity-voice",
+  "displayName": "Antigravity Voice",
+  "description": "Voice-activated AI assistant extension.",
+  "version": "0.1.0",
+  "engines": {
+    "vscode": "^1.90.0"
+  },
+  "categories": [
+    "Other"
+  ],
+  "activationEvents": [
+    "onView:antigravity.view"
+  ],
+  "main": "./dist/extension.js",
+  "contributes": {
+    "viewsContainers": {
+      "activitybar": [
+        {
+          "id": "antigravity-sidebar",
+          "title": "Antigravity",
+          "icon": "media/icon.png"
+        }
+      ]
+    },
+    "views": {
+      "antigravity-sidebar": [
+        {
+          "id": "antigravity.view",
+          "name": "Voice Assistant",
+          "type": "webview"
+        }
+      ]
+    },
+    "commands": [
+      {
+        "command": "antigravity.startVoice",
+        "title": "Antigravity: Start Voice Mode"
+      }
+    ]
+  },
+  "scripts": {
+    "vscode:prepublish": "npm run package",
+    "compile": "tsc -b",
+    "watch": "tsc -b -w",
+    "package": "vsce package",
+    "test": "vitest"
+  },
+  "devDependencies": {
+    "@types/vscode": "^1.90.0",
+    "@types/node": "^20.0.0",
+    "typescript": "^5.0.0",
+    "ts-loader": "^9.0.0",
+    "webpack": "^5.0.0",
+    "webpack-cli": "^5.0.0",
+    "vsce": "^2.0.0"
+  }
+}
